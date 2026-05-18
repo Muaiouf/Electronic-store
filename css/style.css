@@ -6,9 +6,6 @@
 body{
     perspective: 700px;
 }
-header{
-    margin-top: 100px;
-}
 header, .content-new h2:last-of-type, .item, .tech-parent, .services-section, footer{
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
