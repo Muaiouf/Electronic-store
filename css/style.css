@@ -1,0 +1,483 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    perspective: 700px;
+}
+header{
+    margin-top: 100px;
+}
+header, .content-new h2:last-of-type, .item, .tech-parent, .services-section, footer{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.header-bar1, .header-line1 , .header-line2, .bar2-settings, .header-bar3, .next-child, .customer-section, .customer-content, .for-child{
+    position: relative;   
+}
+.header-left{
+    margin-left: 100px;
+}
+.header-left-list ,.header-right-list, .bar2-logo,.bar2-icons-list, .bar2-mid-list, .items-parent, .next-parent, .next-icons, .for-parent, .for-icons, .tech-parent, .services-parent, .join-icons, .footer-categories, .footer-logo, .footer-join{
+    list-style: none;
+    display: flex;
+}
+.header-line1::after , .header-line2::after{
+    bottom: 0;
+}
+.for-watch::after, .for-power::after, .for-keyboard::after, .for-camera::after, .header-line1::after , .header-line2::after{
+    content: '';
+    height: 0;
+    left: 0;
+}
+.header-line2::after, .for-watch::after, .for-power::after, .for-keyboard::after, .for-camera::after{
+    top: 0;
+}
+.careers-li:hover ~ .line-careers::after ,.us-li:hover ~ .line-us::after ,.faq-li:hover ~ .line-faq::after ,.privacy-li:hover ~ .line-privacy::after, .orders-li:hover ~ .line-orders::after, .favourits-li:hover ~ .line-favourits::after, .insta-li:hover ~ .line-insta::after, .facebook-li:hover ~ .line-facebook::after, .linked-li:hover ~ .line-linked::after, .threads-li:hover ~ .line-threads::after, .twitter-li:hover ~ .line-twitter::after{
+    height: 100%;
+    width: 100%;
+    transition: .5s;
+    opacity: 1;
+}
+.header-line1 , .header-line2, .num-icon{
+    width: 3px;
+    height: 25px;
+    margin: 5px 0px 0px -10px;
+}
+.line1{
+    margin-left: -85px;
+}
+.line2{
+    margin-left: 55px;
+}
+.line3{
+    margin-left: -100px;
+}
+.line4{
+    margin-left: 70px;
+}
+.line5{
+    margin-left: -65px;
+}
+.line6, .bar2-logo{
+    margin-left: 40px;
+}
+.line7{
+    margin-left: -87px;
+}
+.line8{
+    margin-left: 58px;
+}
+.header-left-list a ,.header-right-list a{
+    margin: 10px 30px;
+}
+.header-right{
+    top: 1px;
+    right: 100px;
+}
+.line9{
+    margin-left: -110px;
+}
+.line10{
+    margin-left: 85px;
+}
+.line11{
+    margin-left: -95px;
+}
+.line12{
+    margin-left: 65px;
+}
+.line13, .line15, .line17, .line19, .line21{
+    margin-left: -53px;
+}
+.line14, .line16, .line18, .line20, .line22{
+    margin-left: 25px;
+}
+.header-right i:hover, .next-child:hover .front-img{
+    transform: rotatey(180deg);
+}
+.header-right i, .mid-icon:hover ~ .num-icon, .bar2-mid-list > a:hover, .bar2-settings, .content-new button:hover, .item:hover .item-title, .item:hover .item-link, .next-icons a:hover, .next-child:hover .child-title, .for-child:hover .child-title, .for-child:hover .for-icons, .tech-child a:hover, .tech-child img:hover, .service:hover .service-icon, .bar2-settings a:hover, .footer-join button:hover, .footer-content a:hover
+{
+    transition: .5s;
+}
+.header-bar2{
+    height: 100px;
+}
+.header-bar2 span{
+    font-size: 30px;
+    margin-top: 25px;
+}
+.bar2-mid-list{
+    margin: -65px 0px 0px 450px;
+}
+.bar2-mid-list a, .bar2-icons-list a, .header-left-list a ,.header-right-list a, .footer-content a{
+    text-decoration: none;
+}
+.bar2-mid-list a, .bar2-icons-list p, .item-link:hover, .footer-join button, .join-icons a, .bar2-icons-list a{
+    font-size: 20px;
+}
+.bar2-mid-list a, .bar2-icons-list a, .laptops-items span, .join-icons a{
+    margin-left: 20px;
+}
+.bar2-icons-list{
+    margin: -205px 0px 0px 1130px;
+}
+.num-icon{
+    margin: -20px 0px 0px -15px;
+    width: 25px;
+    border-radius: 17px;
+}
+.bar2-icons-list a:hover, .header-right i:hover, .bar2-mid-list > a:hover, .content-new  h2:first-of-type, .next-icons a:hover, .next-child:hover .child-title, .for-child:hover .child-title, .for-icons a:hover, .tech-child a, .tech-child:hover .tech-title, .service:hover .service-icon, .footer-join input, .footer-join button, .join-icons a:hover, .footer-content a{
+    color: green;
+}
+.mid-icon:hover ~ .num-icon{
+    margin-top: -25px;
+}
+.bar2-mid-list > a{
+    width: 83px;
+    height: 30px;
+    border: .5px solid white;
+}    
+.bar2-mid-list > a:hover, .bar2-settings{
+    border: 2px solid green;
+}
+.bar2-settings{
+    width: 250px;
+    height: 180px;
+    background-color: rgb(89, 169, 89);
+    border-radius: 10px;
+    padding: 15px;
+    margin: 30px 0px 0px -250px;
+    z-index: 6;
+}
+.settings-item:focus ~ .bar2-settings, .item:hover .item-link, .next-child:hover .next-icons, .for-child:hover .for-icons, .for-watch:hover::after, .for-power:hover::after, .for-keyboard:hover::after, .for-camera:hover::after{
+    opacity: 1;
+}
+.bar2-settings div{
+    top: 15px;
+    right: 10px;
+}
+.settings-dots{
+    margin-top: -13px;
+}
+.bar2-settings a, .settings-dots, .content-new p, .next-icons i, .for-icons i{
+    line-height: 1.5;
+}
+.header-bar3, .footer-join input, .footer-join button, .next-icons, .content-new button, .for-icons{
+    height: 40px;
+}
+.tech-child a:hover, .header-bar3{
+    font-size: 18px;
+}
+.header-bar3 p{
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+.header-bar3 p, .customer-left-sign, .customer-right-sign{
+    top: 50%;
+}
+.header-bar3 p, .bar2-settings div, .header-right, .header-line1::after , .header-line2::after, .content-new, .next-icons, .next-child h2, .next-child img, .next-price, .customer-content span, .customer-left-sign, .customer-right-sign, .for-child h2, .for-icons, .for-price, .for-watch::after, .for-power::after, .for-keyboard::after, .for-camera::after{
+    position: absolute;
+}
+.header-bar3 a, .bar2-settings a:hover, .item-access, .item-link{
+    color: rgb(4, 248, 4);
+}
+main{
+    height: 72vh;
+    background-image: url(../images/7ee36e065bfe48ba26b216346b63e7ba.jpg);
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size:cover;
+}
+.content-new{
+    margin: 130px 0px 0px 110px;
+}
+.content-new, .next-child, .item, .for-child{
+    width: 320px;
+}
+.content-new, .num-icon, .bar2-mid-list > a, .item, .next-child, .customer-section, .for-child, .for-title, .tech-section h2, .services-parent{
+    text-align: center;
+}
+.content-new  h2:first-of-type{
+    font-family:cursive;
+    line-height: 2.5;
+}
+.content-new h2:last-of-type, .item-title, .customer-content > p, .tech-child p:first-of-type, .tech-child h3, .service h3, .service p, .tech-child a, .footer-content a, .footer-join h2, .footer-content h3{
+    line-height: 2;
+}
+.next-title, .content-new h2:last-of-type, .item-title, .next-icons a, .next-section p, .customer-content h2, .customer-left-sign, .customer-right-sign, .for-section p, .for-icons a, .service-icon{
+    font-size: 29px;
+}
+.content-new p, .next-price span, .next-section p, .customer-content > p, .for-section p, .customer-left-sign, .customer-right-sign, .for-price span, .tech-child p, .footer-join p{
+    opacity: .5;
+}
+.content-new button{
+    font-size: 15px;
+    margin-top: 15px;
+}
+.footer-join button, .content-new button{
+    cursor: pointer;
+}
+.content-new button, .footer-join button{
+    border: 0;
+}
+.header-bar3, .content-new button, .header-bar2 span, .for-title, .tech-child p, .tech-child h3, .join-off h2, .join-off p, footer h3, .footer-logo span{
+    word-spacing: 3;
+}
+.bar2-icons-list p, .content-new button, .header-bar3 p, .next-icons a, .for-icons a, .join-off h2, .join-off p, footer h3, .footer-logo span{
+    color: white;
+}
+.content-new button:hover, .customer-content span, .customer-left-sign, .customer-right-sign, .tech-child a, .service p, .footer-join p, .footer-join input, .footer-join button, .footer-content a:hover{
+    font-weight: bold;
+}
+.header-bar3, .content-new button:hover, .num-icon, .header-line1::after , .header-line2::after{
+    background-color: green;
+}
+.bar2-mid-list a, .bar2-icons-list a, .header-left-list a ,.header-right-list a, .new button:hover{
+    color: black;
+}
+.items-parent{
+    align-items: center;
+    margin:100px auto;
+}
+.items-parent, .next-parent, .services-parent{
+    justify-content: space-evenly;
+}
+.items-parent, .next-section, .for-section{
+    width: 85%;
+}
+.item{
+    height: 300px;
+}
+.item-title{
+    margin-top: -60px;
+}
+.next-child h2, .item-link, .for-child h2, .footer-content a:hover, .footer-join input{
+    font-size: 17px;
+}
+.header-line1::after , .header-line2::after, .item-link, .bar2-settings, .next-icons, .for-icons, .for-watch::after, .for-power::after, .for-keyboard::after, .for-camera::after{
+    opacity: 0;
+}
+.item:hover .item-title{
+    margin-top: -90px;
+}
+.next-section, .for-section{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.tech-parent, .next-section, .for-section, footer hr, .footer-join, .footer-categories{
+    margin: auto;
+}
+.next-title{
+    margin-bottom: -20px;
+}
+.laptops-items{
+    margin: 0px 0px 50px 770px;
+}
+.access-line{
+    height: 5px;
+    background-color: rgb(3, 215, 3);
+    margin-left: 870px;
+}
+.access-line, .next-icons a, .for-icons a{
+    width: 80px;
+}
+.next-parent, .for-title{
+    margin-top: 50px;
+}
+.next-child{
+    transform-style: preserve-3d;
+}
+.next-child, .for-child{
+    height: 450px;
+}
+.next-child img{
+    margin-left: -140px;
+}
+.front-img{
+    backface-visibility: hidden;
+} 
+.next-child:hover .front-img, .for-watch:hover::after, .for-power:hover::after, .for-keyboard:hover::after, .for-camera:hover::after{
+    transition: 1s;
+}
+.next-icons, .content-new button, .for-icons{
+    width: 150px;
+}
+.next-icons, .content-new button, .for-icons, footer{
+    background-color: black;
+}
+.next-icons{
+    transform: translate(50%, 280px);
+}
+.next-child:hover .next-icons, .for-child:hover .for-icons{
+    transition: 2s;
+}
+.next-icons a:hover, .for-icons a:hover{
+    background-color: white;
+}
+.next-child h2, .for-child h2{
+    bottom: 50px;
+    transform: translatex(60px);
+}
+.title-zenith{
+    margin-left: -25px;
+}
+.next-price, .for-price{
+    bottom: 10px;
+    left: 60px;
+}
+.next-price span, .for-price span{
+    margin-left: 15px;
+}
+.pro-price{
+    left: 49px;
+}
+.next-price-slim{
+    left: 55px;
+}
+.next-left-sign{
+    transform: translate(-15px, 250px);
+}
+.next-right-sign, .for-right-sign{
+    margin: -280px 0px 0px 1145px;
+}
+.customer-section, .tech-section{
+    height: 63%;
+    margin-top: 350px;
+    background-color: rgb(231, 230, 230);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.customer-content{
+    width: 60%;
+    margin: 50px auto;
+}
+.customer-content h2{
+    margin-bottom: 40px;
+}
+.customer-content img{
+    border-radius: 60px;
+    margin: 30px 10px 0px 0px;
+}
+.customer-content span{
+    bottom: 40px;
+}
+.customer-jop{
+    margin: -60px 0px 0px 270px;
+}
+.customer-left-sign{
+    left: 10%;
+}
+.customer-right-sign{
+    right: 10%;
+}
+.for-left-sign{
+    transform: translate(-15px, 220px);
+}
+.for-icons{
+    left: 25%;
+    bottom: 30%;
+}
+.for-watch::after, .for-power::after, .for-keyboard::after, .for-camera::after{
+    background-image: url(../images/6b09264b2ae905ef46280f2ac6c4a8b4.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.for-power::after{
+    background-image: url(../images/15611ffc6f90ab84f69cca53b7dc894f.jpg);
+}
+.for-keyboard::after{
+    background-image: url(../images/80408aa05170687b4b021e25d0cb058e.jpg);
+}
+.for-camera::after{
+    background-image:url(../images/362ae007b87083f8882c70fb01a45b0c.jpg);
+}
+.for-watch:hover::after, .for-power:hover::after, .for-keyboard:hover::after, .for-camera:hover::after{
+    height: 78%;
+    width: 100%;
+}
+.for-icons{
+    z-index: 99;
+}
+.tech-section{
+    height: 95vh;
+}
+.tech-section h2{
+    margin: 40px 0px;
+}
+.tech-parent{
+    width: 90%;
+}
+.footer-categories, .footer-join, .tech-parent{
+    justify-content: space-between;
+}
+.tech-child{
+    width: 370px;
+}
+.tech-child img:hover{
+    transform: scale(1.05);
+}
+.services-parent, footer{
+    margin-top: 100px;
+}
+.service-icon{
+    color: rgb(114, 160, 114);
+}
+.service:hover .service-icon{
+    transform: rotatex(360deg);
+}
+.service p{
+    opacity: .7;
+}
+footer{
+    height: 65vh;
+}
+.footer-join{
+    height: 90px;
+}
+.join-off, .join-email{
+    width: 450px;
+}
+.footer-join h2{
+    margin-top: 20px;
+}
+.footer-join input{
+    width: 350px;
+    padding: 10px;
+    margin-top: 30px;
+}
+.footer-join button{
+    width: 90px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(87, 192, 87);
+    margin-left: 5px;
+}
+.footer-join button:hover{
+    transform: scale(1.1);
+}
+.join-icons{
+    margin-top: 40px;
+}
+.join-icons a{
+    color: rgb(114, 160, 114);
+}
+.join-icons a:hover, .bar2-settings a:hover{
+    font-size: 22px;
+}
+footer hr, .footer-join, .footer-categories{
+    width: 85%;
+}
+.footer-categories img{
+    border-radius: 20px;
+}
+.footer-logo{
+    margin-top: 100px;
+}
+.footer-categories span{
+    font-size: 26px;
+    margin: 8px 0px 0px 10px;
+}
+.footer-content{
+    margin-top: 80px;
+}
+.footer-content a:hover{
+    text-decoration: underline;
+}
